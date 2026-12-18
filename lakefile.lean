@@ -37,4 +37,4 @@ lean_exe "tensorlib" where
 --   "https://github.com/leanprover/lean4-cli.git" @ "v4.23.0"
 
 require mathlib from git
-  "https://github.com/leanprover-community/mathlib4" @ "v4.35.0"
+  "https://github.com/leanprover-community/mathlib4" @ "v4.37.0"
